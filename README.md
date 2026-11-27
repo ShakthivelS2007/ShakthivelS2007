@@ -1,33 +1,20 @@
-![Uploading image.png…]()
+<img width="2000" height="1558" alt="image" src="https://github.com/user-attachments/assets/3360581a-c240-4963-8c2a-1176c32d53b4" />
+
+
 
  
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Shakthivel%20S&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=student%20%C2%B7%20builder%20%C2%B7%20always%20learning&descSize=17&descAlignY=60" />
-</p>
-<h3 align="center">Hii, I'm Shakthivel <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="26px"> 🌸</h3>
-<h4 align="center">CS student @ RIT &nbsp;|&nbsp; Python + web dev &nbsp;|&nbsp; AI/ML enthusiast</h4>
+
  
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=F472B6&center=true&vCenter=true&width=620&lines=%3E+hello+world;%3E+building+small+things+that+work;%3E+learning+something+new+(again);%3E+status%3A+debugging" alt="typing" />
-  </a>
-</p>
-<p align="center">
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-F472B6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-7aa2f7?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
----
- 
-## About me
+## About me <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="65px">
  
 Second-year **B.E. Computer Science** student at **Rajalakshmi Institute of Technology**.
 I like machine learning and enjoy trying out new models on interesting problems.
 I also build practical apps, like a smart printing system for my college print centre.
-Happiest when something I built actually runs.
+Happiest when something I built actually runs. 
  
 ---
  
-## Tech stack
+## Tech stack <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZzAxczYzMm9rbTJpbGhhNDdsaGFmM3A2dzY2ODVvaGhkbmVoeDg4NSZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/Y7XgnPqBCRa4Yw2OPZ/giphy.gif" width="65px">
  
 <p align="center">
   <kbd><kbd>AI / ML</kbd><br><br>
@@ -50,7 +37,7 @@ Happiest when something I built actually runs.
 </p>
 ---
  
-## Things I've built
+## Things I've built <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOWc4cjFzbmN6Z3R4eDllYXlqMzFkemdtMDhhM3p3bnJtYXE1ZzJ6byZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cbD4NSXZutjebF8cd8/giphy.gif" width="65px">
  
 | Project | What it is |
 |---|---|
@@ -61,7 +48,7 @@ Happiest when something I built actually runs.
  
 ---
  
-## Stats
+## Stats <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExenM4NHlub2NqaTdmajlsMzN1OTBkdmkxcDhqdGVhdHF1OGhraG5sZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/zK7xO69K89P8czmcLI/giphy.gif" width="65px">
  
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=ShakthivelS2007&show_icons=true&include_all_commits=true&count_private=true&bg_color=1a1b27&title_color=f472b6&text_color=c0caf5&icon_color=7dcfff&border_color=7aa2f7" />
@@ -70,6 +57,6 @@ Happiest when something I built actually runs.
 ---
  
 <p align="center">Always up for project ideas and collabs<br>
-<sub>made with 💗 and a lot of debugging</sub></p>
+<sub>made with 💗 and a lot of cats</sub></p>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=90&section=footer" width="100%" />
  
