@@ -1,4 +1,5 @@
-<!-- Replace YOUR_EMAIL and YOUR_LINKEDIN before publishing -->
+![Uploading image.png…]()
+
  
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Shakthivel%20S&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=student%20%C2%B7%20builder%20%C2%B7%20always%20learning&descSize=17&descAlignY=60" />
